@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRAGNITHA PEMMANABOYANA PORTFOLIO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* 🌈 Color palette: navy, teal, coral, light cream */
+    :root {
+      --navy: #032B44;
+      --teal: #1FA2A6;
+      --coral: #FF6B6B;
+      --cream: #F7F4EA;
+      --dark: #1A1A1A;
+      --light-gray: #F0F0F0;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:sans-serif; background: var(--cream); color: var(--dark); line-height:1.6; }
+    a { color: var(--coral); text-decoration:none; }
+    header {
+      background: var(--navy);
+      color:#fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top:0;
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      z-index:1000;
+    }
+    header .logo { font-size:1.5rem; font-weight:bold; }
+    .toggle { display:none; cursor:pointer; }
+    .menu { list-style:none; display:flex; gap:1rem; }
+    .menu a { color:#fff; padding:.5rem; transition: background .3s;}
+    .menu a:hover { background: var(--teal); border-radius:4px; }
+    .banner {
+      background: var(--teal) url('https://source.unsplash.com/daily?code,design') center/cover no-repeat;
+      height: 90vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:#fff;
+    }
+    .banner h2 { font-size:3rem; margin-bottom:1rem; }
+    .banner span { color: var(--coral); }
+    .btn {
+      display:inline-block;
+      background: var(--coral);
+      color:#fff;
+      padding: .75rem 1.5rem;
+      border-radius:4px;
+      margin-top:1rem;
+      transition: background .3s;
+    }
+    .btn:hover { background: #e65555; }
+    section { padding:4rem 1.5rem; } /* Reduced space between sections */
+    .heading { text-align:center; margin-bottom:2rem; }
+    .heading.white h2 { color:#fff; }
+    .content { display:flex; flex-wrap:wrap; gap:2rem; justify-content:center; }
+    .about .contentbox, .servicesbox, .workbox, .testimonialbox, .contactinfo {
+      background:#fff; border-radius:8px; padding: .75rem 1.5rem; flex:1 1 300px;
+      box-shadow:0 4px 6px rgba(0,0,0,.1);
+    }
+    .servicesbox .icon { font-size:2rem; color: var(--coral); margin-bottom:1rem; }
+    .workbox img { width:100%; border-radius:8px; transition: transform .3s; }
+    .workbox img:hover { transform: scale(1.05); }
+    .testimonialbox { background: var(--light-gray); }
+    .testimonialbox h3 span { color: var(--teal); font-weight:normal; font-size: .9rem; }
+    .contactinfo h3 { margin-bottom:1rem; color: var(--navy); }
+    .box { display:flex; align-items:center; margin-bottom:1rem; }
+    .box .icon { font-size:1.5rem; margin-right:1rem; color: var(--coral); }
+    .formbox form { display:flex; flex-direction:column; gap:1rem; }
+    .formbox input, .formbox textarea {
+      padding:.75rem; border:1px solid #ccc; border-radius:4px;
+    }
+    .formbox input[type="submit"] { background: var(--teal); color:#fff; border:none; cursor:pointer; }
+    .formbox input[type="submit"]:hover { background: #178388; }
+    .copyright { text-align:center; padding:2rem; font-size:.9rem; color:#666; }
+    @media (max-width:768px) {
+      header .toggle { display:block; }
+      .menu { position:absolute; top:100%; left:0; right:0; background: var(--navy); flex-direction:column; display:none; }
+      .menu.active { display:flex; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">Portfolio</a>
+    <div class="toggle" onclick="toggleMenu()">☰</div>
+    <ul class="menu">
+      <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+      <li><a href="#about" onclick="toggleMenu()">About</a></li>
+      <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="toggleMenu()">projects</a></li>
+      <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    </ul>
+  </header>
+
+  <section class="banner" id="home">
+    <div class="text-banner">
+      <h2>Hello, I'm <br><span>PRAGNITHA PEMMANABOYANA</span></h2>
+      <h3>I'm learning Front End Web Design</h3>
+      <a href="#about" class="btn"><h1>About Me</h1></a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="heading"><h2>About Me</h2></div>
+    <div class="content">
+      <div class="contentbox">
+        <h3>I AM FULL STACK DEVELOPER</h3>
+        <img src="C:\Users\pragn\Downloads\WhatsApp Image 2025-12-27 at 20.10.31.jpeg" width="200" height="300" align="right">
+        <p>My name is Pragnitha Pemmanaboyana, and I’m a passionate and curious learner stepping into the world of full stack web development.<br>
+            With a growing interest in technology and design.<br>
+            I’ve started learning core front-end languages like HTML, CSS, and JavaScript through platforms<br> 
+            such as FreeCodeCamp and other online resources. I believe that web development is not just about <br>
+            writing code — it’s about creating meaningful digital experiences that solve problems and add value. <br>
+            This portfolio is a reflection of my learning journey so far, and it represents one of the early steps <br>
+            I’ve taken to build real, functional projects from scratch. I find joy in experimenting with design <br>
+            ideas, turning concepts into interactive web pages, and constantly improving through practice and <br>
+            feedback. My goal is to become a well-rounded developer who is capable of building responsive, <br>
+            accessible, and visually compelling websites, while also contributing to impactful projects in the future.<br>
+</p>
+Enjoy !<br>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills" style="background: var(--navy); color:#fff;">
+    <div class="heading white"><h2>Skills</h2><p>Create a simple HTML/CSS landing page</p></div>
+    <div class="content">
+      <div class="servicesbox"><div class="icon">💻Web Design</div><h2>Web Design</h2><p>Crafting beautiful layouts...</p></div>
+      <div class="servicesbox"><div class="icon">🧩Web Development</div><h2>Web Development</h2><p>Building responsive and interactive sites...</p></div>
+      <div class="servicesbox"><div class="icon">📊Data Analysis</div><h2>Data Analysis</h2><p>Visualizing insights from data...</p></div>
+      <div class="servicesbox"><div class="icon">🎬Video Editing</div><h2>Video Editing</h2><p>Editing short promotional clips...</p></div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+
+  <section class="contact" id="contact" style="background: var(--navy); color:#fff;">
+    <div class="heading white"><h2>Contact Me</h2><p>Have questions or want to collaborate? Message me below.</p></div>
+    <div class="content">
+      <div class="contactinfo">
+        <h3>Contact Information</h3>
+        <div class="box"><div class="icon"><h3>Address</h3>📍 KADAPA,<br> Annamacharya College, <br>Rajampet</div><div><p>KADAPA, Annamacharya College, Rajampet</p></div></div>
+        <div class="box"><div class="icon"><h3>Phone</h3>📞+91 74166-13703</div><div><p>+91 74166-13703</p></div></div>
+        <div class="box"><div class="icon"><h3>Email</h3>✉️pragnithakrishna3@gmail.com</div><div><p>pragnithakrishna3@gmail.com</p></div></div>
+      </div>
+      <div class="formbox">
+        <form>
+          <h3>Send A Message</h3>
+          <input type="text" placeholder="Full Name">
+          <input type="email" placeholder="Your Email">
+          <textarea placeholder="Your Message"></textarea>
+          <input type="submit" value="Send">
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="copyright">
+    Copyright © 2025 Pragnitha Pemmanaboyana. All Rights Reserved.
+  </div>
+
+  <script>
+    function toggleMenu(){
+      document.querySelector('.menu').classList.toggle('active');
+    }
+    window.addEventListener('scroll', () => {
+      document.querySelector('header').classList.toggle('sticky', window.scrollY > 0);
+    });
+  </script>
+</body>
+</html>
